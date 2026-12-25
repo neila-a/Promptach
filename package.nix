@@ -1,7 +1,4 @@
-{
-    pkgs,
-    ...
-}:
+pkgs:
 pkgs.stdenv.mkDerivation rec {
     pname = "promptach";
     version = "0.4.1";
